@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=GMK87 configurator
+Comment=Settings, keys, lighting and screen artwork for the ZUOYA GMK87 keyboard
+Exec=gmk87-configurator
+Icon=gmk87-configurator
+Terminal=false
+Categories=Utility;
+StartupWMClass=gmk87-configurator
