@@ -1,0 +1,151 @@
+# Written by `cargo run --example site_faces`.
+- id: stock
+  name: "Stock"
+  about: "The artwork the keyboard came with."
+- id: terminal
+  name: "Terminal"
+  about: "Phosphor green on black, with scan lines and a prompt."
+- id: amber
+  name: "Amber segments"
+  about: "A seven-segment display like a clock radio."
+- id: paper
+  name: "Paper"
+  about: "Black ink on off-white with one red accent."
+- id: sunset
+  name: "Sunset"
+  about: "A night sky over a pink horizon and a grid."
+- id: midnight
+  name: "Midnight"
+  about: "Soft white numerals on dark slate."
+- id: flip
+  name: "Flip clock"
+  about: "White numerals on black split flaps."
+- id: blueprint
+  name: "Blueprint"
+  about: "Outlined numerals on a drafting grid."
+- id: lcd
+  name: "LCD"
+  about: "Dark segments on grey-green glass."
+- id: dots
+  name: "Dot matrix"
+  about: "Red lamps on a black board."
+- id: neon
+  name: "Neon"
+  about: "Blue tube numerals glowing in the dark."
+- id: pop
+  name: "Pop"
+  about: "Comic numerals on yellow halftone."
+- id: gilt
+  name: "Gilt"
+  about: "Gold serif numerals on bottle green."
+- id: nixie
+  name: "Nixie"
+  about: "Orange numerals glowing in glass tubes."
+- id: vfd
+  name: "VFD"
+  about: "Blue-green segments glowing behind a mesh."
+- id: handheld
+  name: "Handheld"
+  about: "Four olive greens and chunky pixel numerals."
+- id: bevel
+  name: "Bevel"
+  about: "Grey bevelled panels under a navy title bar."
+- id: eink
+  name: "E-ink"
+  about: "Crisp black serif numerals on grey paper."
+- id: scope
+  name: "Oscilloscope"
+  about: "Numerals traced in green over a graticule."
+- id: cassette
+  name: "Cassette"
+  about: "Rounded type on a cream, striped tape label."
+- id: arcade
+  name: "Arcade"
+  about: "Chunky 8-bit numerals over a starfield."
+- id: teletext
+  name: "Teletext"
+  about: "Tall block characters in eight plain colours."
+- id: swiss
+  name: "Swiss"
+  about: "Heavy white grotesque on a red poster grid."
+- id: bauhaus
+  name: "Bauhaus"
+  about: "Circle, triangle and square on cream."
+- id: deco
+  name: "Art Deco"
+  about: "Tall gold numerals over a sunburst fan."
+- id: gazette
+  name: "Gazette"
+  about: "Fat Didone numerals on halftone newsprint."
+- id: chalk
+  name: "Chalkboard"
+  about: "Chalk numerals on dusty slate above a ledge."
+- id: typewriter
+  name: "Typewriter"
+  about: "Unevenly typed numerals and a red ribbon."
+- id: concrete
+  name: "Concrete"
+  about: "Huge black numerals on raw cast concrete."
+- id: memphis
+  name: "Memphis"
+  about: "Squiggles, dots and confetti in pastels."
+- id: ink
+  name: "Ink"
+  about: "Brush numerals on rice paper, and a red seal."
+- id: riso
+  name: "Riso"
+  about: "Pink and blue ink overprinted off register."
+- id: aurora
+  name: "Aurora"
+  about: "Thin white numerals under the northern lights."
+- id: deep
+  name: "Deep"
+  about: "Pale aqua numerals in sunlit deep water."
+- id: pines
+  name: "Pines"
+  about: "Warm white numerals among misty pine ridges."
+- id: dunes
+  name: "Dunes"
+  about: "Cream numerals over dunes at dusk."
+- id: sakura
+  name: "Sakura"
+  about: "Plum numerals on pink by a blossom branch."
+- id: cosmos
+  name: "Cosmos"
+  about: "White numerals in space, by a ringed planet."
+- id: frost
+  name: "Frost"
+  about: "Crisp navy numerals on a frosted pane."
+- id: magma
+  name: "Magma"
+  about: "Molten numerals on cracked black basalt."
+- id: rain
+  name: "Rain"
+  about: "Cool white numerals on a rainy night window."
+- id: glass
+  name: "Glass"
+  about: "White numerals on frosted glass over colour."
+- id: hairline
+  name: "Hairline"
+  about: "Thin black numerals on white, one blue colon."
+- id: carbon
+  name: "Carbon"
+  about: "Slanted numerals on carbon weave, red trim."
+- id: candy
+  name: "Candy"
+  about: "Glossy pink bubble numerals under icing."
+- id: walnut
+  name: "Walnut"
+  about: "Brass numerals inlaid in dark walnut."
+- id: hazard
+  name: "Hazard"
+  about: "Yellow stencil numerals on riveted steel."
+- id: circuit
+  name: "Circuit"
+  about: "White silk-screen numerals on a green board."
+- id: marquee
+  name: "Marquee"
+  about: "Red numerals on a board ringed with bulbs."
+- id: hud
+  name: "HUD"
+  about: "Thin cyan numerals in a head-up display."
