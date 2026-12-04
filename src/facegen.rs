@@ -985,10 +985,23 @@ mod tests {
         assert!((0..12).all(|m| {
             (0..m).all(|other| art.images[idx::MONTH + m] != art.images[idx::MONTH + other])
         }));
+        // Small text in a thin font may have no pixel at full strength, so this looks at the
+        // month's strongest pixel: it is nearer the accent than the text colour or the panel.
+        let far = |p: u16, from: Rgb| {
+            let p = rgb565::to_rgb888(p);
+            (0..3)
+                .map(|i| (i32::from(p[i]) - i32::from(from[i])).pow(2))
+                .sum::<i32>()
+        };
+        let strongest = *art.images[idx::MONTH]
+            .pixels
+            .iter()
+            .max_by_key(|&&p| far(p, nord.surface))
+            .unwrap();
+        let accent = nord.accents[0].1;
         assert!(
-            art.images[idx::MONTH]
-                .pixels
-                .contains(&colour(nord.accents[0].1)),
+            far(strongest, accent) < far(strongest, nord.fg)
+                && far(strongest, accent) < far(strongest, nord.surface),
             "the month is in the accent"
         );
 

@@ -1396,10 +1396,10 @@ mod worker {
         has_entered.recv_timeout(Duration::from_secs(10)).unwrap();
         assert!(worker.busy());
         worker.cancel();
-        go.send(()).unwrap();
-        // Shutting down returns only when the job has ended its session.
         let events = worker.events.try_iter().count();
         assert_eq!(events, 0, "still at the gate");
+        go.send(()).unwrap();
+        // Shutting down returns only when the job has ended its session.
         drop(worker);
         kb.with(|kb| {
             assert_eq!(kb.commands().last(), Some(&0x02));

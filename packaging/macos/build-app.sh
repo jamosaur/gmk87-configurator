@@ -40,5 +40,8 @@ codesign --force --deep --sign - "$app"
 ln -s /Applications "$stage/Applications"
 package="$out/GMK87-configurator-$version-macos.dmg"
 rm -f "$package"
-hdiutil create -volname "GMK87 configurator" -srcfolder "$stage" -ov -format UDZO "$package"
+# hdiutil sizes the image from the folder and comes out too small for a program this large
+# ("No space left on device"), so the size is given: the folder plus room for the file system.
+size=$(( $(du -sm "$stage" | cut -f1) + 40 ))
+hdiutil create -volname "GMK87 configurator" -srcfolder "$stage" -fs HFS+ -size "${size}m" -ov -format UDZO "$package"
 echo "$package"
