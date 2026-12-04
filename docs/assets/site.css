@@ -53,6 +53,7 @@ section > h2 { font-size: 30px; margin: 0 0 8px; text-align: center; }
 section > .sub { color: var(--muted); text-align: center; margin: 0 auto 36px; max-width: 620px; }
 
 .feature { display: grid; grid-template-columns: 5fr 7fr; gap: 40px; align-items: center; margin: 0 0 56px; }
+.feature:nth-of-type(even) { grid-template-columns: 7fr 5fr; }
 .feature:nth-of-type(even) .words { order: 2; }
 .feature h3 { font-size: 22px; margin: 0 0 8px; }
 .feature p { color: var(--muted); margin: 0 0 10px; }
@@ -97,7 +98,7 @@ footer { color: var(--muted); font-size: 14px; text-align: center; padding: 72px
 footer p { margin: 6px 0; }
 
 @media (max-width: 800px) {
-  .feature { grid-template-columns: 1fr; gap: 16px; }
+  .feature, .feature:nth-of-type(even) { grid-template-columns: 1fr; gap: 16px; }
   .feature:nth-of-type(even) .words { order: 0; }
   .guide { grid-template-columns: 1fr; gap: 20px; }
   .guide aside { position: static; }
