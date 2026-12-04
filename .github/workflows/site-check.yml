@@ -1,0 +1,21 @@
+# Builds the website under docs/ the way GitHub Pages does and keeps the result with the run,
+# to look at before it is published. Started by hand only (Actions > Site check > Run workflow).
+name: Site check
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./docs
+          destination: ./_site
+      - uses: actions/upload-artifact@v4
+        with:
+          name: site
+          path: _site
+          if-no-files-found: error
