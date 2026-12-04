@@ -1,0 +1,25 @@
+---
+layout: default
+---
+{% assign guides = site.pages | where: "layout", "guide" | sort: "order" %}
+<div class="guide">
+  <aside>
+    <p class="label">Guides</p>
+    <ul>
+      {% for g in guides %}
+      <li><a href="{{ g.url | relative_url }}"{% if g.url == page.url %} class="here"{% endif %}>{{ g.title }}</a></li>
+      {% endfor %}
+    </ul>
+  </aside>
+  <article>
+    <h1>{{ page.title }}</h1>
+    {% if page.summary %}<p class="lead">{{ page.summary }}</p>{% endif %}
+    {{ content }}
+    <p class="turn">
+      {% for g in guides %}{% if g.url == page.url %}
+        {% unless forloop.first %}{% assign i = forloop.index0 | minus: 1 %}<a href="{{ guides[i].url | relative_url }}">← {{ guides[i].title }}</a>{% endunless %}
+        {% unless forloop.last %}{% assign i = forloop.index0 | plus: 1 %}<a class="next" href="{{ guides[i].url | relative_url }}">{{ guides[i].title }} →</a>{% endunless %}
+      {% endif %}{% endfor %}
+    </p>
+  </article>
+</div>

@@ -1,0 +1,16 @@
+---
+layout: default
+title: Guides
+---
+{% assign guides = site.pages | where: "layout", "guide" | sort: "order" %}
+<main>
+  <section style="padding-top: 32px">
+    <h2>Guides</h2>
+    <p class="sub">Short, step-by-step pages for each thing the app does.</p>
+    <ul class="cards">
+      {% for g in guides %}
+      <li><a href="{{ g.url | relative_url }}"><b>{{ g.title }}</b><span>{{ g.summary }}</span></a></li>
+      {% endfor %}
+    </ul>
+  </section>
+</main>

@@ -1,0 +1,94 @@
+---
+layout: default
+---
+{% assign guides = site.pages | where: "layout", "guide" | sort: "order" %}
+<main>
+  <div class="hero">
+    <img class="banner" src="{{ '/img/banner.png' | relative_url }}" alt="GMK87 configurator" width="1600" height="400">
+    <p>A desktop app for setting up the ZUOYA GMK87: its screen, lighting, keys and macros.
+      For Linux, Windows and macOS, over the keyboard's USB cable.</p>
+    <div class="buttons">
+      <a class="button" href="{{ site.repo }}/releases">Download</a>
+      <a class="button quiet" href="{{ '/guides/getting-started/' | relative_url }}">Get started</a>
+    </div>
+    <img class="shot" src="{{ '/img/screens/clock-presets.png' | relative_url }}" alt="The Clock tab with its built-in faces" width="1485" height="880">
+  </div>
+
+  <section>
+    <h2>Everything the keyboard can do, in one window</h2>
+    <p class="sub">Each tab reads what the keyboard has, shows it, and asks before it changes anything.</p>
+
+    <div class="feature">
+      <div class="words">
+        <h3>A clock face you chose</h3>
+        <p>Pick one of 50 built-in faces, build one from a colour theme, an accent and any font on
+          your computer, or draw every picture yourself in the editor.</p>
+        <a href="{{ '/guides/clock-faces/' | relative_url }}">Change the clock face →</a>
+      </div>
+      <img class="shot" src="{{ '/img/screens/clock-theme.png' | relative_url }}" alt="The Theme mode of the Clock tab" loading="lazy">
+    </div>
+
+    <div class="feature">
+      <div class="words">
+        <h3>Your own animation and images</h3>
+        <p>Open a GIF, choose the part that shows and the frames to use, and send it as the startup
+          animation or to one of the two image slots. The factory ones are a click away.</p>
+        <a href="{{ '/guides/startup-animation/' | relative_url }}">Replace the startup animation →</a>
+      </div>
+      <img class="shot" src="{{ '/img/screens/images.png' | relative_url }}" alt="The Images tab with both slots loaded" loading="lazy">
+    </div>
+
+    <div class="feature">
+      <div class="words">
+        <h3>Lighting with a live preview</h3>
+        <p>Try every backlight effect, colour and speed on a picture of the keyboard before
+          saving it, and set the indicator light under PgDn.</p>
+        <a href="{{ '/guides/lighting/' | relative_url }}">Set up the lighting →</a>
+      </div>
+      <img class="shot" src="{{ '/img/screens/lighting.png' | relative_url }}" alt="The Lighting tab" loading="lazy">
+    </div>
+
+    <div class="feature">
+      <div class="words">
+        <h3>Keys, knob and macros</h3>
+        <p>Remap any key on any of the four layers, change what the knob does, and write the
+          16 macros. The key map is backed up before every write.</p>
+        <a href="{{ '/guides/keys/' | relative_url }}">Remap keys and the knob →</a>
+      </div>
+      <img class="shot" src="{{ '/img/screens/keys.png' | relative_url }}" alt="The Keys tab" loading="lazy">
+    </div>
+
+    <div class="feature">
+      <div class="words">
+        <h3>Clock and firmware</h3>
+        <p>Set the keyboard's clock from your computer, see which firmware it runs, and flash
+          the vendor's V0104, V0111 or V0112 build.</p>
+        <a href="{{ '/guides/firmware/' | relative_url }}">Update the firmware →</a>
+      </div>
+      <img class="shot" src="{{ '/img/screens/firmware.png' | relative_url }}" alt="The Firmware tab" loading="lazy">
+    </div>
+  </section>
+
+  <section id="faces">
+    <h2>{{ site.data.faces | size }} clock faces built in</h2>
+    <p class="sub">Shown at twice the size of the keyboard's 240 × 135 screen.</p>
+    <div class="faces">
+      {% for face in site.data.faces %}
+      <figure>
+        <img src="{{ '/img/faces/' | append: face.id | append: '.png' | relative_url }}" alt="{{ face.name }}" width="480" height="270" loading="lazy">
+        <figcaption>{{ face.name }}<span>{{ face.about }}</span></figcaption>
+      </figure>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section>
+    <h2>Guides</h2>
+    <p class="sub">Short, step-by-step pages for each thing the app does.</p>
+    <ul class="cards">
+      {% for g in guides %}
+      <li><a href="{{ g.url | relative_url }}"><b>{{ g.title }}</b><span>{{ g.summary }}</span></a></li>
+      {% endfor %}
+    </ul>
+  </section>
+</main>

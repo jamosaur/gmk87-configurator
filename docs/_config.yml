@@ -1,0 +1,6 @@
+title: GMK87 configurator
+description: Clock faces, lighting, keys and macros for the ZUOYA GMK87 keyboard.
+url: https://jamosaur.github.io
+baseurl: /gmk87-configurator
+repo: https://github.com/jamosaur/gmk87-configurator
+markdown: kramdown
